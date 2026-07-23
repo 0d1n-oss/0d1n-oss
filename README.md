@@ -1,5 +1,5 @@
 ## Soy Carlos (0d1n-oss)
-<img width="7686" height="3042" alt="banner-github" src="https://github.com/0d1n-oss/0d1n-oss/assets/banner.png" />
+<img width="7686" height="3042" alt="banner-github" src="https://github.com/0d1n-oss/0d1n-oss/blob/main/assets/banner.png" />
 
 ## 🚀 Sobre mí
 
